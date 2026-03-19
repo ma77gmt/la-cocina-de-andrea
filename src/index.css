@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #f7f3ef;
+  --ivory: #fffdf9;
+  --rose: #d8a7a1;
+  --gold: #c6a07a;
+  --chocolate: #3a2e2a;
+  --taupe: #8b776d;
+
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--chocolate);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
